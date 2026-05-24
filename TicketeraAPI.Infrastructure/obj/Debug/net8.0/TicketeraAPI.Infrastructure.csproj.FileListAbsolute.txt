@@ -1,0 +1,17 @@
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Infrastructure\bin\Debug\net8.0\TicketeraAPI.Infrastructure.deps.json
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Infrastructure\bin\Debug\net8.0\TicketeraAPI.Infrastructure.dll
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Infrastructure\bin\Debug\net8.0\TicketeraAPI.Infrastructure.pdb
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Infrastructure\bin\Debug\net8.0\TicketeraAPI.Application.dll
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Infrastructure\bin\Debug\net8.0\TicketeraAPI.Domain.dll
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Infrastructure\bin\Debug\net8.0\TicketeraAPI.Application.pdb
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Infrastructure\bin\Debug\net8.0\TicketeraAPI.Domain.pdb
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Infrastructure\obj\Debug\net8.0\TicketeraAPI.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Infrastructure\obj\Debug\net8.0\TicketeraAPI.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Infrastructure\obj\Debug\net8.0\TicketeraAPI.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Infrastructure\obj\Debug\net8.0\TicketeraAPI.Infrastructure.AssemblyInfo.cs
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Infrastructure\obj\Debug\net8.0\TicketeraAPI.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Infrastructure\obj\Debug\net8.0\Ticketer.9E7C0095.Up2Date
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Infrastructure\obj\Debug\net8.0\TicketeraAPI.Infrastructure.dll
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Infrastructure\obj\Debug\net8.0\refint\TicketeraAPI.Infrastructure.dll
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Infrastructure\obj\Debug\net8.0\TicketeraAPI.Infrastructure.pdb
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Infrastructure\obj\Debug\net8.0\ref\TicketeraAPI.Infrastructure.dll

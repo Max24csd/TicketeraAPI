@@ -1,0 +1,15 @@
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Application\bin\Debug\net8.0\TicketeraAPI.Application.deps.json
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Application\bin\Debug\net8.0\TicketeraAPI.Application.dll
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Application\bin\Debug\net8.0\TicketeraAPI.Application.pdb
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Application\bin\Debug\net8.0\TicketeraAPI.Domain.dll
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Application\bin\Debug\net8.0\TicketeraAPI.Domain.pdb
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Application\obj\Debug\net8.0\TicketeraAPI.Application.csproj.AssemblyReference.cache
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Application\obj\Debug\net8.0\TicketeraAPI.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Application\obj\Debug\net8.0\TicketeraAPI.Application.AssemblyInfoInputs.cache
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Application\obj\Debug\net8.0\TicketeraAPI.Application.AssemblyInfo.cs
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Application\obj\Debug\net8.0\TicketeraAPI.Application.csproj.CoreCompileInputs.cache
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Application\obj\Debug\net8.0\Ticketer.2B8FF12C.Up2Date
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Application\obj\Debug\net8.0\TicketeraAPI.Application.dll
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Application\obj\Debug\net8.0\refint\TicketeraAPI.Application.dll
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Application\obj\Debug\net8.0\TicketeraAPI.Application.pdb
+C:\Users\Max\RiderProjects\TicketeraAPI\TicketeraAPI.Application\obj\Debug\net8.0\ref\TicketeraAPI.Application.dll
